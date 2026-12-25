@@ -1,0 +1,25 @@
+Shift: Morning
+Date: 2026-12-24
+Station: BAH
+Supervisor: Duty Supervisor A
+Weather: Clear, wind 8 kt from 320
+
+Equipment:
+- GPU-7 (ground power unit) moved from Stand 12 to Stand 8
+- Belt loader BL-3 reported minor hydraulic leak, tagged out of service
+- Tug TG-2 fuel level at 35 percent, refuel scheduled
+
+Flights:
+- Flight XY123 (A320) delayed 40 minutes, reason: late inbound aircraft
+- Flight XY456 (B737) on time, pushback at 09:15 local
+
+Staffing:
+- Ramp agent R-12 called in sick, coverage arranged from standby pool
+- New hire orientation completed for 2 ramp agents
+
+Open items:
+- Follow up on GPU-7 cable inspection before evening shift
+- Belt loader BL-3 repair quote pending from maintenance
+
+Notes:
+- No safety incidents reported this shift
