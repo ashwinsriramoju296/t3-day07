@@ -1,0 +1,26 @@
+Shift: Night
+Date: 2026-12-24 to 2026-12-25
+Station: BAH
+Supervisor: Duty Supervisor C
+Weather: Clear, wind 6 kt from 340
+
+Equipment:
+- GPU-7 stable, no faults reported
+- Fuel truck FT-4 out of service pending brake inspection
+
+Flights:
+- Overnight cargo batch: 4 flights handled, all on time
+- Flight XY321 (B737) early arrival, stand change to 14
+
+Incidents:
+- None reported
+
+Staffing:
+- Night crew reduced to minimum, 2 agents on medical leave
+
+Open items:
+- Brake inspection for FT-4 scheduled for 06:00
+- Hand over cargo paperwork to morning shift
+
+Notes:
+- Quiet shift, no disruptions
