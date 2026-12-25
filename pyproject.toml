@@ -1,0 +1,9 @@
+[project]
+name = "t3-day07-handover"
+version = "0.1.0"
+description = "Shift handover brief generator for aviation ground services."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
